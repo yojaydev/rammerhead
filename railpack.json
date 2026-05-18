@@ -1,4 +1,3 @@
 {
-  "$schema": "https://schema.railpack.com",
-  "installCmd": "npm install"
+  "$schema": "https://schema.railpack.com"
 }
